@@ -1,6 +1,6 @@
 # Giulia_portfolio
 
-Static portfolio website for Giulia Libardi ("glibas arts"): about, poetry, copywriting, writings, drawings and contact sections.
+Static portfolio website for Giulia Libardi ("glibas arts"): about, poetry, copywriting, writings, drawings and contact sections. Built in 2019-2020.
 
 ## Running it
 
@@ -10,7 +10,7 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html`, or serve t
 
 - `index.html` the whole site
 - `assets/`, `js/`, `images/` styles, scripts and images
-- `gallery_one/` to `gallery_nine/`, `gallery_two/` drawing galleries
+- `gallery_*/` drawing galleries
 - `pdf/` downloadable documents
 
 ## Credits and licensing
